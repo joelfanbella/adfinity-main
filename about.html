@@ -24,13 +24,8 @@
 <link rel="shortcut icon" href="favicon.ico">
 
 <link href="stylesheets/master.css" rel="stylesheet">
-<!--
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">-->
-
-  
-      <link rel="stylesheet" href="css/style.css">
-
-<script src="less/less-1.7.3.min.js"></script>
+<link href="stylesheets/revamped.css" rel="stylesheet" media="all">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
 <meta name="msvalidate.01" content="1E89922CBB2602D72D3DA42AD57F5DD4" />
 <meta name="google-site-verification" content="muzMTIAzsQOOlH7GinwwAvYOMFt_EWBlQMABbvjz6PQ" />
@@ -46,100 +41,37 @@
 <!-- main navigation trigger -->
 
 
+<!-- Header & Navigation -->
 <header class="masthead">
-	<a href="index.html"><img class="main-logo" alt="adfinity logo" title="" src="images/logo-badge-white.png"/></a>
-
-
+  <a href="index.html">
+    <img class="main-logo" alt="Adfinity Logo" title="Adfinity" src="images/logo-badge-white.png"/>
+  </a>
+  
+  <button class="menu-trigger" aria-label="Toggle Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
 </header>
 
-
-
-<!-- main menu : starts -->
-
-<!-- main menu : ends -->
-
-<!-- mobile only navigation : starts -->
-<div  class="open">
-	<span class="cls"></span>
-	<span>
-
-	
-	
-	
-		<ul class="sub-menu">
-<li>
-				<a href="index.html" title="about">Home</a>
-			</li>
-				<!--<p class="ap">About Us</p>-->
-			<li>
-				<a href="about.html" title="about">Magic of Adfinity</a>
-			</li>
-				
-
-
-
-
-
-
-			<li>
-				<a href="chairman.html" title="skills">Chairman's Message
-				
-			
-				
-				
-				
-				</a>
-			</li>
-				<li>
-				<a href="management.html" title="skills">Management Team
-				
-			
-				
-				
-				
-				</a>
-			</li>
-			<li>
-				<a href="ourpresence.html" title="jobs">Film Profile</a>
-			</li>
-			<li>
-				<a href="products.html" title="contact">Products and Services</a>
-			</li>
-			<li>
-                <a href="ourprojects.html" title="contact">Our Projects</a>
-              </li>
-              <li>
-                <a href="ourstaticdivision.html" title="contact">Our Static Division</a>
-              </li>
-			<li>
-				<a href="advantage.html" title="contact">Advantage Adfinity</a>
-			</li>
-			<li>
-				<a href="be360.html" title="contact">BE360 <sup>0</sup></a>
-			</li>
-			<li>
-				<a href="advertisers.html" title="contact">Brands  Positively Impacted</a>
-			</li>
-			<li>
-				<a href="customsolutions.html" title="contact">Custom Solutions</a>
-			</li>
-			<li>
-				<a href="#subscribeform" title="contact">Contact us</a>
-			</li>
-			
-			
-			
-			
-
-
-
-
-
-		</ul>
-	</span>
-	<span class="cls"></span>
-</div>
-<!-- mobile only navigation : ends -->
+<!-- Fullscreen Overlay Menu -->
+<nav class="navigation-menu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">Magic of Adfinity</a></li>
+    <li><a href="chairman.html">Chairman's Message</a></li>
+    <li><a href="management.html">Management Team</a></li>
+    <li><a href="ourpresence.html">Our Presence</a></li>
+    <li><a href="products.html">Products and Services</a></li>
+    <li><a href="ourprojects.html">Our Projects</a></li>
+    <li><a href="ourstaticdivision.html">Our Static Division</a></li>
+    <li><a href="advantage.html">Advantage Adfinity</a></li>
+    <li><a href="be360.html">BE360</a></li>
+    <li><a href="advertisers.html">Brands Impacted</a></li>
+    <li><a href="customsolutions.html">Custom Solutions</a></li>
+    <li><a href="#subscribeform">Contact Us</a></li>
+  </ul>
+</nav>
 
 
 
@@ -155,55 +87,159 @@
 
 <section class="mastwrap page-top-space">
 
-
-<div class="container-fluid">
-	<div class="row">
-		
-		<article class="col-md-12 text-center about-bg page-bg ">
-		<img src="images/bg/Magic-of-adfinty.jpg"/>
-		<div class="pbg">
-			<h1 class="main-heading font2"><span>The Magic of Adfinity</span></h1>
-			<div class="clearfix"></div>
-			<p class="white"><a href="index.html">Home </a>/ The Magic of Adfinity</p>
-			<div class="clearfix"></div>
-			</div>
+<div class="container-fluid" style="padding: 0;">
+	<div class="row" style="margin: 0;">
+		<article class="col-md-12 text-center about-bg page-bg" style="position: relative; height: 350px; overflow: hidden; padding: 0; display: flex; align-items: center; justify-content: center;">
+		<img src="images/bg/Magic-of-adfinty.jpg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.4);"/>
+		<div class="pbg" style="position: relative; z-index: 2;">
+			<h1 class="main-heading font2" style="font-size: 3rem; font-weight: 800; color: #fff; margin: 0;"><span>About Adfinity</span></h1>
+			<p class="white" style="margin-top: 15px; font-size: 1.1rem; margin-bottom: 0;"><a href="index.html" style="color: var(--color-secondary);">Home</a> / About Us</p>
+		</div>
 		</article>
-
-
 	</div>
 </div>
 
-<div class="container">
+<div class="container-custom" style="padding: 80px 30px;">
+  <!-- Our Story Section -->
+  <div class="grid-2col" style="margin-bottom: 80px;">
+    <div>
+      <p class="section-tagline">Our Story</p>
+      <h2 class="section-title">Created with a <span class="text-accent">Clear Purpose</span></h2>
+    </div>
+    <div>
+      <p style="font-size: 1.15rem; line-height: 1.8; margin-bottom: 20px; color: var(--color-primary);">
+        Adfinity Display Solutions was created with a clear purpose—to become a trusted technology partner for organisations seeking world-class visual communication solutions.
+      </p>
+      <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-muted);">
+        As part of the Adfinity Group, we combine engineering expertise, international manufacturing partnerships and local execution capabilities to deliver projects across India and the GCC. Our focus is not on selling products alone, but on understanding customer objectives and designing systems that create measurable business value.
+      </p>
+    </div>
+  </div>
 
+  <hr style="border-color: var(--border-color); margin-bottom: 80px;">
 
-	<div class="row add-top">
-		
-		<article class="col-md-10 col-md-offset-1 text-center">
-			<p class="tagline">"Images are not only visual, they are also auditory, they involve sensuous impressions and bundles of information"</p>
-			
-			<hr>
+  <!-- Our Philosophy & Global Presence Section -->
+  <div class="grid-2col" style="margin-bottom: 80px;">
+    <div>
+      <p class="section-tagline">Our Philosophy</p>
+      <h2 class="section-title">Simplifying <span class="text-accent">Communication</span></h2>
+      <p style="font-size: 1.15rem; line-height: 1.8; color: var(--color-muted); margin-top: 20px;">
+        Technology should simplify communication, inspire audiences and perform reliably every day. Every project is approached with careful planning, technical precision and a commitment to long-term partnerships.
+      </p>
+    </div>
+    <div style="background: rgba(255, 255, 255, 0.01); border: 1px solid var(--border-color); padding: 40px; border-radius: 16px;">
+      <p class="section-tagline">Global Reach</p>
+      <h3 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 15px; color: #fff;">Global Presence</h3>
+      <p style="font-size: 1.1rem; line-height: 1.7; color: var(--color-muted);">
+        Adfinity Display Solutions serves customers across India and the GCC with regional support and global manufacturing capabilities. Our experience spans projects in the UAE, Saudi Arabia, Qatar, Bahrain and India, enabling us to understand diverse project requirements, regulatory environments and operating conditions.
+      </p>
+    </div>
+  </div>
 
-		</article>
-		
-	</div>
+  <hr style="border-color: var(--border-color); margin-bottom: 80px;">
 
-<div class="row add-bottom">
-		
-		<article class="col-md-12  text-justify">
-			<p>As one of the largest and fastest growing economies in the world, Indian retail is driven by rising incomes, growing consumerism and an ever changing lifestyle. Marketers hence, are constantly looking for innovative and cost effective media solutions that are engaging and can be customized to suit brand requirement while offering an optimum ROI.</p>
-           
-            <p>The growth of the e-commerce industry, media and entertainment, lifestyle segments, telecommunication and smart phone segments drive experiential marketing and retailers have increasingly started turning to omni-channel marketing to expand their presence across various consumer touch points which in turn, further driving the demand for innovative digital OOH media.</p>
-            
-            <p>With the growth of digital indoor and outdoor media due to increasing number of retail outlets and advertising opportunities at Airports, Metro stations, malls, retail chains, multiplexes, convention centres, stadiums and more; Adfinity Global Solutions brings a gamut of options in the digital signage and screen space suited for a variety of industries, functions and requirements adding greater value to brand marketing strategies.</p>
-            
-            <p>Setting international standards in brand communication and retail shopping experience, Bangalore based Adfinity Global Solutions offers advanced technology and innovative visual media solutions across India as well as the Middle East. </p>
-           
-		</article>
-		
+  <!-- Vision & Mission -->
+  <div class="grid-2col" style="margin-bottom: 80px; gap: 40px;">
+    <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--border-color); padding: 45px; border-radius: 16px; height: 100%;">
+      <div style="font-size: 2.5rem; color: var(--color-secondary); margin-bottom: 20px;"><i class="fa fa-eye"></i></div>
+      <h3 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 15px; color: #fff;">Our Vision</h3>
+      <p style="font-size: 1.15rem; line-height: 1.7; color: var(--color-muted);">
+        To become one of the most respected visual technology companies across Asia and the Middle East.
+      </p>
+    </div>
+    
+    <div style="background: rgba(255, 255, 0, 0.01); border: 1px solid rgba(255, 255, 0, 0.1); padding: 45px; border-radius: 16px; height: 100%;">
+      <div style="font-size: 2.5rem; color: var(--color-secondary); margin-bottom: 20px;"><i class="fa fa-rocket"></i></div>
+      <h3 style="font-size: 1.75rem; font-weight: 700; margin-bottom: 15px; color: #fff;">Our Mission</h3>
+      <p style="font-size: 1.15rem; line-height: 1.7; color: var(--color-muted);">
+        To deliver innovative, reliable and sustainable display solutions that empower organisations to communicate with impact.
+      </p>
+    </div>
+  </div>
 
+  <hr style="border-color: var(--border-color); margin-bottom: 80px;">
+
+  <!-- Core Values -->
+  <div style="margin-bottom: 80px;">
+    <div class="section-header" style="margin-bottom: 50px;">
+      <p class="section-tagline">What Guides Us</p>
+      <h2 class="section-title">Core <span class="text-accent">Values</span></h2>
+      <p>These values define our culture and guide how we conduct business and deliver projects.</p>
+    </div>
+    
+    <div class="grid-cards" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px;">
+      <div class="card-modern" style="padding: 30px;">
+        <div class="card-icon" style="font-size: 2rem; margin-bottom: 15px;"><i class="fa fa-lightbulb-o"></i></div>
+        <h3 class="card-title" style="font-size: 1.25rem; margin-bottom: 10px;">Innovation</h3>
+        <p class="card-desc">Constantly exploring new methodologies and technologies to deliver future-ready visual display environments.</p>
+      </div>
+      
+      <div class="card-modern" style="padding: 30px;">
+        <div class="card-icon" style="font-size: 2rem; margin-bottom: 15px;"><i class="fa fa-handshake-o"></i></div>
+        <h3 class="card-title" style="font-size: 1.25rem; margin-bottom: 10px;">Integrity</h3>
+        <p class="card-desc">Operating transparently, honoring our commitments, and holding ourselves to the highest ethical standards.</p>
+      </div>
+
+      <div class="card-modern" style="padding: 30px;">
+        <div class="card-icon" style="font-size: 2rem; margin-bottom: 15px;"><i class="fa fa-gears"></i></div>
+        <h3 class="card-title" style="font-size: 1.25rem; margin-bottom: 10px;">Engineering Excellence</h3>
+        <p class="card-desc">Focusing on meticulous planning, technical precision, and robust designs that perform reliably every single day.</p>
+      </div>
+
+      <div class="card-modern" style="padding: 30px;">
+        <div class="card-icon" style="font-size: 2rem; margin-bottom: 15px;"><i class="fa fa-smile-o"></i></div>
+        <h3 class="card-title" style="font-size: 1.25rem; margin-bottom: 10px;">Customer Success</h3>
+        <p class="card-desc">Understanding customer objectives and building visual solutions that generate measurable business and brand value.</p>
+      </div>
+
+      <div class="card-modern" style="padding: 30px;">
+        <div class="card-icon" style="font-size: 2rem; margin-bottom: 15px;"><i class="fa fa-line-chart"></i></div>
+        <h3 class="card-title" style="font-size: 1.25rem; margin-bottom: 10px;">Continuous Improvement</h3>
+        <p class="card-desc">Refining our capabilities, lifecycle supports, and quality checkpoints to stay at the forefront of display solutions.</p>
+      </div>
+
+      <div class="card-modern" style="padding: 30px;">
+        <div class="card-icon" style="font-size: 2rem; margin-bottom: 15px;"><i class="fa fa-group"></i></div>
+        <h3 class="card-title" style="font-size: 1.25rem; margin-bottom: 10px;">Long-term Relationships</h3>
+        <p class="card-desc">Fostering deep-seated collaborative partnerships with our clients, suppliers, and manufacturing networks.</p>
+      </div>
+    </div>
+  </div>
+
+  <hr style="border-color: var(--border-color); margin-bottom: 80px;">
+
+  <!-- Brand Promise -->
+  <div style="background: rgba(255, 255, 0, 0.02); border: 1px dashed rgba(255, 255, 0, 0.2); padding: 50px; border-radius: 20px; text-align: center;">
+    <p class="section-tagline">Our Commitment</p>
+    <h2 class="section-title" style="margin-bottom: 30px;">Brand <span class="text-accent">Promise</span></h2>
+    <p style="font-size: 1.25rem; color: var(--color-primary); max-width: 800px; margin: 0 auto 30px; font-weight: 500;">
+      Our commitment is simple:
+    </p>
+    
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; max-width: 1000px; margin: 0 auto 40px; text-align: left;">
+      <div style="display: flex; gap: 15px; align-items: flex-start;">
+        <div style="color: var(--color-secondary); font-size: 1.25rem;"><i class="fa fa-check-circle"></i></div>
+        <p style="color: #fff; font-size: 1.05rem; font-weight: 500; margin: 0;">Deliver exceptional display technology.</p>
+      </div>
+      <div style="display: flex; gap: 15px; align-items: flex-start;">
+        <div style="color: var(--color-secondary); font-size: 1.25rem;"><i class="fa fa-check-circle"></i></div>
+        <p style="color: #fff; font-size: 1.05rem; font-weight: 500; margin: 0;">Execute every project with engineering precision.</p>
+      </div>
+      <div style="display: flex; gap: 15px; align-items: flex-start;">
+        <div style="color: var(--color-secondary); font-size: 1.25rem;"><i class="fa fa-check-circle"></i></div>
+        <p style="color: #fff; font-size: 1.05rem; font-weight: 500; margin: 0;">Support every installation with long-term service.</p>
+      </div>
+      <div style="display: flex; gap: 15px; align-items: flex-start;">
+        <div style="color: var(--color-secondary); font-size: 1.25rem;"><i class="fa fa-check-circle"></i></div>
+        <p style="color: #fff; font-size: 1.05rem; font-weight: 500; margin: 0;">Build lasting relationships based on trust, quality and performance.</p>
+      </div>
+    </div>
+    
+    <p style="font-size: 1.25rem; font-weight: 600; color: #fff; border-top: 1px solid var(--border-color); padding-top: 30px; display: inline-block; margin-bottom: 0;">
+      Adfinity Display Solutions is more than a technology provider—we are your long-term visual communication partner.
+    </p>
+  </div>
 </div>
-
-	</div>
 
 <!--
 
@@ -329,7 +365,7 @@
                <li> <a href="about.html">Magic of Adfinity</a></li>
                 <li> <a href="chairman.html">Chairman's Message</a></li>
                 <li> <a href="management.html">Management Team</a></li>
-                 <li> <a href="ourpresence.html">Film Profile</a></li>
+                 <li> <a href="ourpresence.html">Our Presence</a></li>
               <li><a href="products.html">Products and Services</a></li>
               <li><a href="advantage.html">Advantage of Adfinity</a></li>
                        <li> <a href="be360.html">BE360 <sup>0</sup></a></li>
@@ -615,6 +651,39 @@
   <script src='http://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js'></script>
 
     <script src="js/index.js"></script>
+
+  <!-- Navigation and UI Interactions -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const trigger = document.querySelector('.menu-trigger');
+      const menu = document.querySelector('.navigation-menu');
+      
+      if (trigger && menu) {
+        trigger.addEventListener('click', () => {
+          trigger.classList.toggle('active');
+          menu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking links
+        menu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            trigger.classList.remove('active');
+            menu.classList.remove('active');
+          });
+        });
+      }
+      
+      // Scrolled header background
+      const header = document.querySelector('.masthead');
+      window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      });
+    });
+  </script>
 
 <script type="text/javascript">
 jQuery(function($){
